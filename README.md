@@ -111,6 +111,84 @@ GLX Media Android TV is free. Licence and trial only apply to GLX Media Server. 
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+### 🔗 Its place in the GLX Media family
+
+| Program | Role |
+|---|---|
+| 💠 [GLX Media Server](https://github.com/Dreamdancer100/GLX-Media-Server) | Main program at home: libraries, covers, users, continue watching, licence |
+| 🖥️ [GLX Media Windows](https://github.com/Dreamdancer100/GLX-Media-Windows) | free Windows window for the same server |
+| 📺 **GLX Media Android TV** | free TV app for the server |
+| 📺 [GLX Media TV One](https://github.com/Dreamdancer100/GLX-Media-TV-One) | standalone TV app with no server at all |
+| 📱 GLX Remote | phone as remote, keys travel through the server to the TV app |
+
+Whatever you change on the TV, such as covers, favourites or watched episodes, is stored on the server. It shows up right away on the PC, in the browser and on the phone.
+
+### 🔎 Connecting
+
+- 🏠 **Search the home network:** the app finds your GLX Media Server by itself. If the screen stays black, it searches on its own after 4 seconds.
+- ⌨️ **Enter an address:** for example `192.168.0.20:8420` or `https://media.example.com`.
+- 📷 **Sign in with your phone:** scan the QR code on the TV and confirm on the phone, no password typing on the TV.
+- 🔁 **Change server** any time in the menu.
+
+### ▶️ GLX Player with VLC engine
+
+| Feature | What's included |
+|---|---|
+| 🎞️ **Engine** | libVLC: plays practically every format, including MKV with AC3 or DTS audio, and converts AC3, DTS and TrueHD to PCM itself (important for Bluetooth speakers) |
+| 🔊 **Audio track** | every track of the file |
+| 💬 **Subtitles** | chosen right in the player |
+| 🔈 **Output** | sound via device, speaker or Bluetooth |
+| 📍 **Marker** | set, jump to, delete |
+| 🔁 **Playback** | repeat and shuffle with one button, next and previous file |
+| 🎛️ **Control bar** | slim icons in your design colour: previous track, rewind, play/pause, fast forward, next track, plus position, remaining and total time. Top or bottom |
+
+- 🎮 **D-pad like Kodi:** left and right to seek, up and down jump 10 minutes.
+- ⏯️ **Continue watching:** next time you choose continue, from the marker or from the start.
+- 🎵 **Music and audio plays:** the player opens large and keeps playing while you browse.
+- 📂 **"Open with":** videos, music and HLS streams (`.m3u8`) from other apps open in the GLX Player too.
+- ↪️ **With another app:** hand any file to a different player if you like.
+
+### 📺 Built for the TV
+
+- 🏠 **Continue watching on the Android TV home screen:** movies and episodes appear in the "Continue watching" row of Google TV or GLX Launcher, with cover. Selecting one resumes at the saved spot.
+- ⌨️ **GLX keyboard** from GLX Explorer TV: made for the remote, wraps around left and right, capitals once or as caps lock, undo and redo for the last 20 steps. Or use the device keyboard or text from your phone.
+- 📐 **Size and margin** right in the app, default 80 % and 4 %, so nothing is cut off on the TV.
+- ✨ **Screensaver:** after 0 to 30 minutes without a key, with your own video looping silently, from the library or any folder on the server.
+- 🎨 **12 designs and 10 icon sets** from your account, even the exit dialog appears in the GLX design.
+- 📱 **Remote for the whole box:** with the accessibility service turned on, GLX Remote also controls Home, Back, D-pad, OK and playback when GLX Media is not in front (not in the Google Play version).
+- ⬇️ **GLX Remote app** can be downloaded right in the TV app under Settings › Remote.
+
+### 🎬 Content from the server
+
+The app shows your library from GLX Media Server with everything set up there:
+
+- 📚 Libraries for movies, shows, music, audio plays and "Automatic", with main folders in the side menu
+- 🖼️ Covers and descriptions from TMDB, iTunes, Deezer or the folder
+- ⭐ Favourites, A–Z bar, search, tile or list view
+- 👤 Own profile per user, children without a password if you like
+- 🔄 Videos the device cannot play are converted by the server while playing
+
+### ⬇️ Updates and editions
+
+- 🔐 **Own update** from glx-tools.de with checksum. The app checks first whether there is enough free storage.
+- 🛒 **Google Play edition:** no own app update and no accessibility service, updates come through Google Play.
+- 🧩 Runs on 32-bit and 64-bit devices (armeabi-v7a and arm64-v8a).
+
+### 📋 In short
+
+| | |
+|---|---|
+| 📺 System | Android TV or Google TV from Android 6 |
+| 🔌 Needs | a running GLX Media Server on the network |
+| 💶 Price | free, licence and trial only on the server |
+| 🌍 Languages | German and English, built-in help |
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Android TV or Google TV
